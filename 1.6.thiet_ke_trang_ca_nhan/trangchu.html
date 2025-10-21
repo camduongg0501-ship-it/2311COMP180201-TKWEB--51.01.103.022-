@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Giới thiệu bản thân</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #ffe6e6, #fff8f2);
+      margin: 0;
+      padding: 0;
+      color: #333;
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff9aa2, #ffb6b9);
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      border-bottom: 3px solid #ffd5cd;
+    }
+
+    header h1 {
+      font-size: 36px;
+      letter-spacing: 1px;
+      animation: slideIn 1s ease-out;
+    }
+
+    @keyframes slideIn {
+      from { transform: translateY(-30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    nav {
+      background-color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #e67300;
+      margin: 15px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+
+    nav a:hover {
+      color: #fff;
+      background-color: #ff9aa2;
+      transform: scale(1.05);
+    }
+
+    .content {
+      max-width: 800px;
+      margin: 50px auto;
+      background: white;
+      border-radius: 25px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      padding: 40px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    .content:hover {
+      transform: scale(1.01);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    img.avatar {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 6px solid #ffb6b9;
+      margin-bottom: 20px;
+      object-fit: cover;
+      box-shadow: 0 0 20px rgba(255, 182, 185, 0.6);
+      transition: transform 0.3s ease;
+    }
+
+    img.avatar:hover {
+      transform: scale(1.08) rotate(3deg);
+    }
+
+    h2 {
+      color: #e67300;
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    hr {
+      border: none;
+      height: 2px;
+      background: linear-gradient(to right, #ffb6b9, #ffd5cd);
+      margin: 25px auto;
+      width: 80%;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+      background-color: #fff;
+      border-top: 2px solid #ffd5cd;
+      font-size: 15px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌸 Trang cá nhân của Tôi 🌸</h1>
+    <p>Chào mừng bạn đến với website của mình!</p>
+  </header>
+
+  <nav>
+    <a href="trangchu.html">Trang chủ</a>
+    <a href="kehoach.html">Kế hoạch học tập</a>
+    <a href="sothich.html">Sở thích</a>
+    <a href="lienhe1.html">Liên hệ</a>
+  </nav>
+
+  <div class="content">
+    <img src="./avt.png" alt="Ảnh đại diện" class="avatar">
+    <h2>Giới thiệu bản thân</h2>
+    <p><strong>Họ và tên:</strong> Hồ Thị Cẩm Dương</p>
+    <p><strong>Ngày sinh:</strong> 05/01/2007</p>
+    <p><strong>Tuổi:</strong> 18</p>
+    <p><strong>Điện thoại:</strong> 0363 420 564</p>
+    <p><strong>Địa chỉ:</strong> TP. Hồ Chí Minh</p>
+    <p><strong>Email:</strong> camduongg0501@gmail.com</p>
+    <hr>
+    <p>💬 Xin chào! Mình là học sinh yêu thích công nghệ và thiết kế web. Mình mong muốn học hỏi thêm nhiều kiến thức mới và tạo ra những website thú vị!</p>
+  </div>
+
+  <footer>
+    © 2025 - Trang cá nhân của Hồ Thị Cẩm Dương
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Kế hoạch học tập</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #fff4e6, #ffe8f3);
+      margin: 0;
+      padding: 0;
+      color: #333;
+      animation: fadeIn 1s ease;
+    }
+
+    /* Hiệu ứng fade mượt khi tải trang */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      background-color: #ffb6b9;
+      color: white;
+      text-align: center;
+      padding: 25px 0;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    header p {
+      margin: 8px 0 0;
+      font-size: 18px;
+      font-style: italic;
+    }
+
+    nav {
+      background-color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #e67300;
+      margin: 20px;
+      font-weight: bold;
+      font-size: 17px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff4d4d;
+      text-shadow: 0 0 8px rgba(255, 99, 71, 0.5);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #fff;
+      border-radius: 25px;
+      padding: 40px 50px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      animation: fadeIn 1.2s ease;
+    }
+
+    h2 {
+      color: #e67300;
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: #ffb6b9;
+      margin: 10px auto;
+      border-radius: 10px;
+    }
+
+    .plan {
+      background-color: #fff8f0;
+      border-left: 8px solid #ffb6b9;
+      border-radius: 15px;
+      margin: 25px 0;
+      padding: 25px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+      transform: scale(1);
+    }
+
+    .plan:hover {
+      transform: scale(1.02);
+      background-color: #fffaf8;
+      box-shadow: 0 6px 15px rgba(255, 182, 185, 0.3);
+    }
+
+    .plan h3 {
+      color: #ff6f61;
+      font-size: 22px;
+      margin-bottom: 12px;
+      text-shadow: 0 0 5px rgba(255, 182, 185, 0.3);
+    }
+
+    .plan ul {
+      list-style-type: "🌸 ";
+      padding-left: 20px;
+    }
+
+    .plan ul li {
+      margin: 8px 0;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #fff;
+      color: #777;
+      margin-top: 50px;
+      border-top: 1px solid #ffdada;
+    }
+
+    /* Hiệu ứng hoa bay nhẹ nhàng */
+    .petal {
+      position: fixed;
+      top: -10px;
+      background: rgba(255, 192, 203, 0.8);
+      border-radius: 50%;
+      width: 12px;
+      height: 12px;
+      animation: fall 10s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎓 Kế hoạch học tập của tôi 🎓</h1>
+    <p>Đặt mục tiêu - Lên kế hoạch - Chinh phục thành công!</p>
+  </header>
+
+  <nav>
+    <a href="trangchu.html">Trang chủ</a>
+    <a href="kehoach.html">Kế hoạch học tập</a>
+    <a href="sothich.html">Sở thích</a>
+    <a href="lienhe1.html">Liên hệ</a>
+  </nav>
+
+  <div class="container">
+    <h2>Mục tiêu học tập năm 2025</h2>
+
+    <div class="plan">
+      <h3>📘 Học tập trên lớp</h3>
+      <ul>
+        <li>Đạt được kết quả học tập tốt.</li>
+        <li>Tích cực tham gia thảo luận và phát biểu trong giờ học.</li>
+        <li>Ôn tập kiến thức cũ hằng tuần và chuẩn bị bài mới trước khi lên lớp.</li>
+      </ul>
+    </div>
+
+    <div class="plan">
+      <h3>💻 Kỹ năng của môn chuyên ngành</h3>
+      <ul>
+        <li>Thành thạo HTML, CSS, JavaScript để hoàn thành tốt môn thiết kế web.</li>
+        <li>Thường xuyên rèn luyện kỹ năng code.</li>
+        <li>Thực hiện ít nhất 2 dự án nhỏ để luyện kỹ năng thực hành.</li>
+      </ul>
+    </div>
+
+    <div class="plan">
+      <h3>📚 Phát triển bản thân</h3>
+      <ul>
+        <li>Đọc và tìm hiểu thêm tài liệu về những môn chuyên ngành.</li>
+        <li>Tham gia các câu lạc bộ để rèn luyện kỹ năng giao tiếp và làm việc nhóm.</li>
+        <li>Học thêm tiếng Anh để đạt trình độ B1 hoặc cao hơn.</li>
+      </ul>
+    </div>
+
+    <div class="plan">
+      <h3>🌟 Mục tiêu dài hạn</h3>
+      <ul>
+        <li>Ra trường đúng hạn và đạt kết quả tốt.</li>
+        <li>Phát triển bản thân trở thành một giáo viên tự tin, sáng tạo và thành công với công việc của mình.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 - Trang kế hoạch học tập của Hồ Thị Cẩm Dương
+  </footer>
+</body>
+</html>
